@@ -11,16 +11,16 @@
 
   <br />
 
-  <img src="https://via.placeholder.com/800x450/1e1e2e/cdd6f4?text=📸+Insert+Your+Awesome+Screenshot+Here" alt="Project Screenshot" width="800" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" />
+  <img src="https://github.com/user-attachments/assets/44e25a5d-415a-465a-81e2-99aee639ce6a" alt="Project Screenshot" width="800" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" />
 
   <br /><br />
 
-  <p>
-    <strong>See it in action:</strong><br/>
-    <a href="https://www.youtube.com/watch?v=DUMMY_LINK_HERE">
-      <img src="https://img.shields.io/badge/▶_Watch_the_Demo_Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch Demo" />
-    </a>
-  </p>
+<div align="center">
+  <video src="https://github.com/user-attachments/assets/c693bf3f-4dfe-4d53-b111-a691ee750f1a" width="1000" controls muted poster="https://github.com/user-attachments/assets/44e25a5d-415a-465a-81e2-99aee639ce6a">
+    Your browser does not support the video tag.
+  </video>
+</div>
+
 
 </div>
 
@@ -58,8 +58,8 @@
 <p><i>Note: Leave the Ollama server running in the background (usually running by default after installation on <code>http://localhost:11434</code>).</i></p>
 
 <h3>2. Clone the Repository</h3>
-<pre><code>git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-cd YOUR_REPO_NAME</code></pre>
+<pre><code>git clone https://github.com/Devansh501/local-llm-summariser.git
+cd local-llm-summariser</code></pre>
 
 <h3>3. Install Dependencies</h3>
 <p>Use <code>uv</code> to instantly create a virtual environment and install the required packages:</p>
@@ -90,5 +90,5 @@ uv pip install openai beautifulsoup4 requests ipython rich</code></pre>
 <p>Pull requests are welcome! If you have ideas to make the prompt even snarkier or improve the scraping logic, feel free to open an issue or submit a PR.</p>
 
 <div align="center">
-  <p>Built with ☕, 🐍 Python, and Local AI.</p>
+  <p>Built with ☕, Python, and Local AI.</p>
 </div>
