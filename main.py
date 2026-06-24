@@ -21,7 +21,7 @@ def fetch_website_contents(url):
         text = ""
     return (title + "\n\n" + text)[:2_000]
 
-client = OpenAI(base_url="http://localhost:11434/v1",api_key="random shit")
+client = OpenAI(base_url="http://localhost:11434/v1",api_key="random text")
 
 system_prompts="""
 You are a snarky assistant that analyzes the contents of a website,
